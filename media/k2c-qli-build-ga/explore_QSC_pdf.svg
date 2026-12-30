@@ -25,7 +25,7 @@
 		<v:layer v:name="Connector" v:index="1"/>
 		<g id="group7-1" transform="translate(1.25,-1.25)" v:mID="7" v:groupContext="group">
 			<title></title>
-			<a xlink:href="https://players.brightcove.net/1414329538001/4JiZQnWhg_default/index.html?videoId=6355998443112" target="_blank">
+			<a xlink:href="https://s7d1.scene7.com/s7viewers/html5/VideoViewer.html?asset=dmqualcommprod/6355998443112-1-AVS" target="_blank">
 				<g id="shape1-2" v:mID="1" v:groupContext="shape">
 					<title></title>
 					<rect v:rectContext="foreign" x="0" y="1.62501" width="342.431" height="182.451" class="st1"/>
@@ -5229,7 +5229,7 @@
 					<rect v:rectContext="foreign" x="0" y="1.62501" width="342.431" height="182.451" class="st1"/>
 				</g>
 			</a>
-			<a xlink:href="https://players.brightcove.net/1414329538001/4JiZQnWhg_default/index.html?videoId=6355998443112" target="_blank">
+			<a xlink:href="https://s7d1.scene7.com/s7viewers/html5/VideoViewer.html?asset=dmqualcommprod/6355998443112-1-AVS" target="_blank">
 				<g id="group6-6" v:mID="6" v:groupContext="group">
 					<title></title>
 					<g id="shape2-7" v:mID="2" v:groupContext="shape" v:layerMember="0">
